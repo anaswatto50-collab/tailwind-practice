@@ -10,21 +10,30 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            montserrat: ['Montserrat', 'sans-serif'],
-          },
-          colors: {
-            'dark-bg': '#26335D',
-            'primary': '#FC724D',
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        fontFamily: {
+          montserrat: ['Montserrat', 'sans-serif'],
+        },
+        colors: {
+          'dark-bg': '#26335D',
+          'primary': '#FC724D',
+          'royal-purple': '#6D28D9',
+          'mint-green': '#10B981',
+          brand: {
+            light: '#FDE68A',
+            DEFAULT: '#F59E0B',
+            dark: '#B45309',
           }
         }
       }
     }
-  </script>
+  }
+</script>
+
 </head>
 <body class="min-h-screen bg-slate-950 text-white py-12 px-4 sm:px-6 selection:bg-sky-500 selection:text-white">
 
@@ -91,7 +100,195 @@
           class="text-sm text-slate-400 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-amber-500 file:text-slate-950 file:font-bold hover:file:bg-amber-400 cursor-pointer" />
       </div>
     </div>
+          <!-- Divider Patti (Topic Separate Karne Ke Liye) -->
+    <div class="py-8">
+      <div class="h-1 w-full bg-gradient-to-r from-transparent via-amber-500 to-transparent rounded-full"></div>
+    </div>
 
-  </div>
+    <!-- Topic 2 Main Center Heading -->
+    <div class="text-center space-y-2 pb-4 border-b border-slate-800">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+        Theme Switching
+      </h1>
+      <p class="text-sm text-slate-400">
+        Light Mode & Dark Mode Practice Examples
+      </p>
+    </div>
+
+    <!-- Example 01: Interactive Theme Toggle Button -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Example 01 — Manual Toggle Switch</span>
+        <button onclick="document.documentElement.classList.toggle('dark')" 
+          class="px-4 py-2 rounded-lg text-sm font-semibold bg-amber-500 text-slate-950 hover:bg-amber-400 transition">
+          Switch Theme (Light / Dark)
+        </button>
+      </div>
+
+      <!-- Yeh Box Theme Ke Sath Apna Rang Badlega -->
+      <div class="p-6 rounded-xl border transition-colors duration-300 bg-white text-slate-900 border-slate-200 dark:bg-slate-800 dark:text-white dark:border-slate-700">
+        <h3 class="text-lg font-bold">Yeh Ek Theme-Aware Card Hai</h3>
+        <p class="text-sm mt-1 text-slate-600 dark:text-slate-300">
+          CLICK ON BUTTONS AND WATCH DARK THEME&LIGHT THEME 
+        </p>
+      </div>
+    </div>
+
+    <!-- Example 02: Theme-Based Buttons & Badges -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Example 02 — Elements Changing Colors</span>
+      
+      <div class="p-6 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 flex flex-wrap items-center justify-between gap-4 transition-colors duration-300">
+        <div>
+          <p class="font-semibold text-slate-900 dark:text-white">Status Indicator</p>
+          <p class="text-xs text-slate-500 dark:text-slate-400">EVERY ELEMENT ADJUST WITH THEME</p>
+        </div>
+        <span class="px-3 py-1 text-xs font-bold rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700">
+          Active Mode
+        </span>
+      </div>
+    </div>
+    <!-- Divider Patti (Topic 4 Separate Karne Ke Liye) -->
+    <div class="py-8">
+      <div class="h-1 w-full bg-gradient-to-r from-transparent via-purple-500 to-transparent rounded-full"></div>
+    </div>
+
+    <!-- Topic 4 Main Center Heading -->
+    <div class="text-center space-y-2 pb-4 border-b border-slate-800">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+        Custom Color Schemes
+      </h1>
+      <p class="text-sm text-slate-400">
+        Apne Brand Ke Khaas Rang Aur Shades Banana
+      </p>
+    </div>
+
+    <!-- Example 01: Single Custom Colors -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Example 01 — Single Custom Colors</span>
+      <p class="text-sm text-slate-300">
+        Yeh color Tailwind mein pehle se nahi they, mai ney khud <code class="text-amber-400">tailwind.config</code> mein banaye hain:
+      </p>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="p-4 rounded-lg bg-primary text-white font-semibold text-center shadow">
+          bg-primary (#FC724D)
+        </div>
+        <div class="p-4 rounded-lg bg-royal-purple text-white font-semibold text-center shadow">
+          bg-royal-purple (#6D28D9)
+        </div>
+        <div class="p-4 rounded-lg bg-mint-green text-slate-950 font-semibold text-center shadow">
+          bg-mint-green (#10B981)
+        </div>
+      </div>
+    </div>
+
+    <!-- Example 02: Custom Color Shades (Light, Default, Dark) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Example 02 — Brand Color Palette (Shades)</span>
+      <p class="text-sm text-slate-300">
+        Ek hi rang ke 3 shades (<code class="text-amber-400">brand-light</code>, <code class="text-amber-400">brand</code>, <code class="text-amber-400">brand-dark</code>) bana kar hover effect dena:
+      </p>
+
+      <div class="p-6 rounded-xl bg-brand-light/10 border border-brand-dark flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h4 class="text-brand font-bold text-lg">Brand Identity Card</h4>
+          <p class="text-xs text-slate-300">Is card ka border, heading aur button sab custom shades hain.</p>
+        </div>
+        <button class="px-5 py-2.5 rounded-lg bg-brand hover:bg-brand-dark text-slate-950 hover:text-white font-bold text-sm transition">
+          Hover Me (Brand Shade)
+        </button>
+      </div>
+    </div>
+
+         <!-- Divider Patti (Topic 5 Separate Karne Ke Liye) -->
+    <div class="py-8">
+      <div class="h-1 w-full bg-gradient-to-r from-transparent via-emerald-500 to-transparent rounded-full"></div>
+    </div>
+
+    <!-- Topic 5 Main Center Heading -->
+    <div class="text-center space-y-2 pb-4 border-b border-slate-800">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+        Transitions, Transforms & Keyframes
+      </h1>
+      <p class="text-sm text-slate-400">
+        Smooth Hover Effects &  Built-in Animations
+      </p>
+    </div>
+
+    <!-- Example 01: Transitions (Smooth Color & Size Change) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Example 01 — Smooth Transitions</span>
+      <p class="text-sm text-slate-300">
+        Dono buttons par mouse le ja kar dekhey first halkey sey jhatkey sey chnage hoo gah, doosra <code class="text-emerald-400">transition duration-500</code> se smoothly:
+      </p>
+      
+      <div class="flex flex-wrap gap-4">
+        <button class="px-5 py-2.5 rounded-lg bg-slate-700 hover:bg-emerald-500 hover:text-slate-950 font-semibold text-sm">
+          Bina Transition (Jhatka)
+        </button>
+        <button class="px-5 py-2.5 rounded-lg bg-slate-700 hover:bg-emerald-500 hover:text-slate-950 font-semibold text-sm transition-all duration-500 ease-in-out">
+          Smooth Transition (500ms)
+        </button>
+      </div>
+    </div>
+
+    <!-- Example 02: Transforms (Scale, Rotate, Translate) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Example 02 — Transforms (Hover Movement)</span>
+      <p class="text-sm text-slate-300">
+        3 differents cards (<code class="text-sky-400">scale</code>), ek ghumega (<code class="text-sky-400">rotate</code>), aur ek upar uthega (<code class="text-sky-400">-translate-y</code>):
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+        <div class="p-5 rounded-xl bg-slate-800 border border-slate-700 text-center cursor-pointer transition duration-300 hover:scale-105 hover:border-sky-400">
+          <p class="font-bold text-sky-400">Scale (Zoom)</p>
+          <p class="text-xs text-slate-400 mt-1">hover:scale-105</p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-slate-800 border border-slate-700 text-center cursor-pointer transition duration-300 hover:rotate-3 hover:border-amber-400">
+          <p class="font-bold text-amber-400">Rotate (Tilt)</p>
+          <p class="text-xs text-slate-400 mt-1">hover:rotate-3</p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-slate-800 border border-slate-700 text-center cursor-pointer transition duration-300 hover:-translate-y-2 hover:border-emerald-400">
+          <p class="font-bold text-emerald-400">Translate (Lift Up)</p>
+          <p class="text-xs text-slate-400 mt-1">hover:-translate-y-2</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Example 03: Keyframes (Built-in Animations) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+      <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Example 03 — Keyframe Animations</span>
+      <p class="text-sm text-slate-300">
+        Tailwind ki bani-banayi keyframe animations;
+      </p>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center pt-2">
+        <div class="p-4 rounded-lg bg-slate-950 border border-slate-800 flex flex-col items-center gap-3">
+          <div class="w-8 h-8 border-4 border-rose-500 border-t-transparent rounded-full animate-spin"></div>
+          <span class="text-xs text-slate-300 font-mono">animate-spin</span>
+        </div>
+
+        <div class="p-4 rounded-lg bg-slate-950 border border-slate-800 flex flex-col items-center gap-3">
+          <span class="relative flex h-6 w-6 mt-1">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-6 w-6 bg-emerald-500"></span>
+          </span>
+          <span class="text-xs text-slate-300 font-mono">animate-ping</span>
+        </div>
+
+        <!-- <div class="p-4 rounded-lg bg-slate-950 border border-slate-800 flex flex-col items-center gap-3">
+          <div class="w-16 h-6 bg-slate-700 rounded animate-pulse mt-1"></div>
+          <span class="text-xs text-slate-300 font-mono">animate-pulse</span>
+        </div> -->
+
+        <!-- <div class="p-4 rounded-lg bg-slate-950 border border-slate-800 flex flex-col items-center gap-3">
+          <div class="w-6 h-6 bg-amber-400 rounded-full animate-bounce mt-1"></div>
+          <span class="text-xs text-slate-300 font-mono">animate-bounce</span>
+        </div> -->
+      </div>
+    </div>
 
 </body>
