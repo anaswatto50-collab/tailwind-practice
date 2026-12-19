@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical Thrive</title>
+  <!-- Montserrat Font (Full Correct URL) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            montserrat: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            'dark-bg': '#26335D',
+            'primary': '#FC724D',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen bg-slate-950 text-white py-12 px-4 sm:px-6 selection:bg-sky-500 selection:text-white">
+
+  <div class="max-w-3xl mx-auto space-y-8">
+    
+    <!-- Main Center Heading -->
+    <div class="text-center space-y-2 pb-4 border-b border-slate-800">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+        Pseudo Elements
+      </h1>
+      <p class="text-sm text-slate-400">
+        Tailwind CSS Practice Examples
+      </p>
+    </div>
+
+    <!-- Example 1: before & after (Orange) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Example 01 — before &amp; after</span>
+      <h2 class="text-xl font-bold after:content-[''] after:block after:w-16 after:h-1 after:bg-orange-500 after:mt-2">
+        Heading with Orange Underline
+      </h2>
+    </div>
+
+    <!-- Example 2: placeholder (Emerald Green) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Example 02 — placeholder</span>
+      <div>
+        <input type="text" placeholder="Type your name here..." 
+          class="w-full sm:w-80 px-4 py-2.5 rounded-lg bg-slate-800 border border-slate-700 text-white placeholder:text-emerald-400 placeholder:italic focus:outline-none focus:border-emerald-500" />
+      </div>
+    </div>
+
+    <!-- Example 3: selection (Sky Blue) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Example 03 — selection</span>
+      <p class="text-base text-slate-300">
+        Is line ko mouse se select/highlight karke dekho—is par <strong class="text-sky-400">Sky Blue</strong> background aayega!
+      </p>
+    </div>
+
+    <!-- Example 4: marker (Purple) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Example 04 — marker</span>
+      <ul class="list-disc pl-6 space-y-1 text-slate-300 marker:text-purple-500 marker:text-xl">
+        <li>Dental Care</li>
+        <li>Emergency Case</li>
+        <li>Quick Examination</li>
+      </ul>
+    </div>
+
+    <!-- Example 5: first-letter (Rose Pink) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Example 05 — first-letter</span>
+      <p class="text-slate-300 leading-relaxed first-letter:text-4xl first-letter:font-bold first-letter:text-rose-500 first-letter:mr-1">
+        DentalCare is most focused in helping you discover your most beautiful smile and healthy teeth.
+      </p>
+    </div>
+
+    <!-- Example 6: file (Amber Yellow) -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+      <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Example 06 — file</span>
+      <div>
+        <input type="file" 
+          class="text-sm text-slate-400 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-amber-500 file:text-slate-950 file:font-bold hover:file:bg-amber-400 cursor-pointer" />
+      </div>
+    </div>
+
+  </div>
+
+</body>
